@@ -1,0 +1,169 @@
+Date,Type,Category,Merchant,Payment_Mode,Amount
+2026-07-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,25309
+2026-07-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-07-04,Expense,Food,Canteen,Credit Card,651
+2026-07-24,Expense,,Canteen,UPI,1014
+2026-07-03,Expense,Transport,UBER INDIA,UPI,557
+2026-07-23,Expense,Entertainment,Spotify,Debit Card,1069
+2026-07-26,Expense,Food,DMart,Debit Card,1015
+2026-07-05,Expense,Transport,Rapido,UPI,339
+2026-07-12,Expense,Utilities,Jio Recharge,Credit Card,238
+2026-07-18,Expense,Food,Zomato,UPI,750
+2026-07-20,Expense,,Jio Recharge,Debit Card,292
+2026-07-08,Expense,Utilities,Airtel Fiber,Debit Card,356
+2026-07-15,Expense,Utilities,Airtel Fiber,Credit Card,877
+2026-07-09,Expense,Food,ZOMATO ONLINE,Debit Card,651
+2026-07-13,Expense,Utilities,Jio Recharge,Debit Card,814
+2026-07-25,Expense,Food,SWIGGY*ORDER,UPI,796
+2026-07-03,Expense,Transport,IndianOil,Credit Card,585
+2026-07-13,Expense,Shopping,AMAZON.IN,Credit Card,785
+2026-07-18,Expense,Entertainment,Spotify,Cash,967
+2026-07-05,Expense,Entertainment,Spotify,UPI,246
+2026-07-05,Expense,Transport,Metro Card,UPI,938
+2026-07-15,Expense,Entertainment,Spotify,UPI,384
+2026-07-18,Expense,Utilities,Jio Recharge,Credit Card,378
+2026-07-06,Expense,Shopping,Amazon,Credit Card,2490
+2026-07-06,Expense,Entertainment,BookMyShow,Credit Card,1189
+2026-07-05,Expense,Utilities,Airtel Fiber,UPI,813
+2026-07-04,Expense,Utilities,Electricity Board,Debit Card,268
+2026-08-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,25161
+2026-08-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-08-03,Expense,Food,Canteen,Cash,291
+2026-08-18,Expense,Transport,UBER INDIA,Cash,488
+2026-08-28,Expense,Entertainment,Spotify,Debit Card,561
+2026-08-13,Expense,Utilities,Electricity Board,Cash,397
+2026-08-03,Expense,,Airtel Fiber,Debit Card,601
+2026-08-23,Expense,Food,SWIGGY*ORDER,UPI,214
+2026-08-03,Expense,Entertainment,BookMyShow,Credit Card,1144
+2026-08-05,Expense,Entertainment,Netflix,Cash,647
+2026-08-26,Expense,Shopping,AMAZON.IN,UPI,698
+2026-08-12,Expense,Shopping,Myntra,Cash,2269
+2026-08-22,Expense,Food,Swiggy,Cash,844
+2026-08-04,Expense,Transport,UBER INDIA,Debit Card,1068
+2026-08-06,Expense,Utilities,Electricity Board,Debit Card,304
+2026-08-28,Expense,Entertainment,BookMyShow,UPI,180
+2026-08-25,Expense,Transport,UBER INDIA,Cash,1144
+2026-08-28,Expense,,Amazon,Debit Card,1276
+2026-08-13,Expense,Utilities,Electricity Board,Credit Card,1016
+2026-08-24,Expense,Entertainment,Netflix,Cash,467
+2026-08-07,Expense,Food,ZOMATO ONLINE,UPI,792
+2026-08-19,Expense,Shopping,AMAZON.IN,UPI,2467
+2026-08-28,Expense,Transport,Uber,UPI,631
+2026-08-19,Expense,Transport,IndianOil,UPI,317
+2026-08-19,Expense,Entertainment,Netflix,Credit Card,684
+2026-08-23,Expense,Utilities,Airtel Fiber,Credit Card,960
+2026-08-21,Expense,,Electricity Board,Credit Card,298
+2026-09-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,25272
+2026-09-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-09-19,Expense,Food,Swiggy,Debit Card,1186
+2026-09-12,Expense,Food,SWIGGY*ORDER,Credit Card,733
+2026-09-27,Expense,Entertainment,Netflix,Credit Card,166
+2026-09-18,Expense,Utilities,Jio Recharge,UPI,425
+2026-09-04,Expense,Entertainment,BookMyShow,Credit Card,727
+2026-09-23,Expense,Utilities,Airtel Fiber,Credit Card,1185
+2026-09-28,Expense,,Swiggy,Cash,716
+2026-09-11,Expense,Transport,Rapido,Debit Card,1054
+2026-09-14,Expense,Entertainment,BookMyShow,UPI,304
+2026-09-23,Expense,Transport,IndianOil,UPI,906
+2026-09-05,Expense,Shopping,AMAZON.IN,UPI,1131
+2026-09-26,Expense,Food,swiggy ,Debit Card,661
+2026-09-12,Expense,Entertainment,Spotify,Debit Card,634
+2026-09-26,Expense,Transport,Metro Card,UPI,517
+2026-09-11,Expense,Shopping,AMAZON.IN,Credit Card,826
+2026-09-04,Expense,Shopping,Amazon,Cash,955
+2026-09-15,Expense,,Electricity Board,Debit Card,606
+2026-09-07,Expense,Shopping,Flipkart,Credit Card,2270
+2026-09-25,Expense,Utilities,Electricity Board,Cash,828
+2026-09-04,Expense,Utilities,Airtel Fiber,Credit Card,228
+2026-09-14,Expense,Utilities,Jio Recharge,Credit Card,1043
+2026-09-17,Expense,,Zomato,Debit Card,671
+2026-09-14,Expense,Food,ZOMATO ONLINE,Debit Card,895
+2026-09-22,Expense,Utilities,Jio Recharge,Credit Card,405
+2026-09-10,Expense,Entertainment,Spotify,Cash,818
+2026-10-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,24605
+2026-10-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-10-18,Expense,Transport,UBER INDIA,Cash,926
+2026-10-06,Expense,Entertainment,Netflix,Credit Card,981
+2026-10-01,Expense,Utilities,Electricity Board,Debit Card,1030
+2026-10-20,Expense,Utilities,Electricity Board,Cash,1055
+2026-10-17,Expense,Shopping,AMAZON.IN,UPI,1081
+2026-10-21,Expense,Entertainment,Spotify,UPI,631
+2026-10-08,Expense,Transport,UBER INDIA,UPI,244
+2026-10-16,Expense,Entertainment,BookMyShow,Cash,998
+2026-10-19,Expense,Transport,Metro Card,Cash,968
+2026-10-21,Expense,Food,DMart,UPI,1020
+2026-10-26,Expense,Entertainment,Spotify,UPI,660
+2026-10-04,Expense,Shopping,AMAZON.IN,Cash,1867
+2026-10-18,Expense,Entertainment,Spotify,Cash,1183
+2026-10-18,Expense,Shopping,AMAZON.IN,Cash,1421
+2026-10-08,Expense,Utilities,Jio Recharge,Cash,639
+2026-10-03,Expense,Utilities,Airtel Fiber,Credit Card,837
+2026-10-18,Expense,Food,SWIGGY*ORDER,Debit Card,623
+2026-10-05,Expense,Transport,Uber,Cash,984
+2026-10-15,Expense,Shopping,Amazon,Debit Card,2205
+2026-10-25,Expense,Entertainment,Netflix,UPI,929
+2026-10-12,Expense,Utilities,Electricity Board,Cash,601
+2026-10-09,Expense,Shopping,Myntra,UPI,1296
+2026-10-22,Expense,Shopping,AMAZON.IN,Cash,2383
+2026-10-20,Expense,Entertainment,BookMyShow,Cash,205
+2026-10-14,Expense,Transport,Metro Card,Debit Card,252
+2026-11-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,24670
+2026-11-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-11-07,Expense,Shopping,Flipkart,Credit Card,2058
+2026-11-09,Expense,,Flipkart,UPI,1463
+2026-11-18,Expense,Food,swiggy ,Debit Card,290
+2026-11-21,Expense,Food,DMart,UPI,656
+2026-11-01,Expense,Entertainment,BookMyShow,Debit Card,408
+2026-11-04,Expense,Entertainment,BookMyShow,Cash,674
+2026-11-06,Expense,Entertainment,Netflix,UPI,485
+2026-11-04,Expense,Entertainment,BookMyShow,Credit Card,918
+2026-11-23,Expense,Transport,Uber,Debit Card,358
+2026-11-10,Expense,Entertainment,BookMyShow,UPI,861
+2026-11-22,Expense,Utilities,Airtel Fiber,Credit Card,175
+2026-11-27,Expense,Shopping,Amazon,Cash,2467
+2026-11-27,Expense,Shopping,AMAZON.IN,Cash,860
+2026-11-21,Expense,Utilities,Jio Recharge,Cash,1102
+2026-11-24,Expense,Entertainment,Spotify,Credit Card,652
+2026-11-03,Expense,Utilities,Electricity Board,Debit Card,1101
+2026-11-22,Expense,Shopping,Flipkart,UPI,1512
+2026-11-06,Expense,Shopping,AMAZON.IN,Credit Card,2133
+2026-11-09,Expense,Entertainment,Netflix,Credit Card,170
+2026-11-07,Expense,Food,SWIGGY*ORDER,Cash,1150
+2026-11-08,Expense,,Myntra,Cash,2123
+2026-11-10,Expense,Transport,Metro Card,Debit Card,777
+2026-11-12,Expense,Shopping,Flipkart,Cash,2027
+2026-11-12,Expense,Shopping,Flipkart,Credit Card,1014
+2026-11-24,Expense,Transport,Rapido,UPI,529
+2026-12-01,Income,Allowance/Salary,Bank Transfer,Bank Transfer,25512
+2026-12-02,Expense,Rent,PG Hostel Rent,UPI,7500
+2026-12-16,Expense,Utilities,Jio Recharge,Credit Card,355
+2026-12-10,Expense,,Rapido,Debit Card,769
+2026-12-18,Expense,Transport,Rapido,UPI,261
+2026-12-23,Expense,Transport,Metro Card,UPI,175
+2026-12-16,Expense,Shopping,Myntra,Credit Card,877
+2026-12-09,Expense,Shopping,Amazon,UPI,1320
+2026-12-19,Expense,Food,SWIGGY*ORDER,Debit Card,772
+2026-12-08,Expense,Food,ZOMATO ONLINE,Cash,612
+2026-12-13,Expense,Shopping,Myntra,Credit Card,2261
+2026-12-14,Expense,Utilities,Jio Recharge,UPI,353
+2026-12-07,Expense,Transport,Rapido,UPI,471
+2026-12-18,Expense,Food,SWIGGY*ORDER,UPI,986
+2026-12-20,Expense,Shopping,Flipkart,UPI,974
+2026-12-10,Expense,Shopping,Amazon,Debit Card,2392
+2026-12-26,Expense,Entertainment,Netflix,Debit Card,1020
+2026-12-08,Expense,Transport,Rapido,Debit Card,296
+2026-12-26,Expense,Utilities,Jio Recharge,Credit Card,1049
+2026-12-23,Expense,Utilities,Jio Recharge,Cash,707
+2026-12-16,Expense,Shopping,Amazon,UPI,2321
+2026-12-11,Expense,Entertainment,Spotify,UPI,337
+2026-12-22,Expense,Entertainment,Netflix,UPI,701
+2026-12-25,Expense,Transport,Metro Card,Cash,719
+2026-12-19,Expense,Shopping,Myntra,UPI,1462
+2026-12-11,Expense,Utilities,Jio Recharge,UPI,479
+2026-12-23,Expense,Shopping,Flipkart,Cash,2166
+2026-08-28,Expense,,Amazon,Debit Card,1276
+2026-08-07,Expense,Food,ZOMATO ONLINE,UPI,792
+2026-11-07,Expense,Shopping,Flipkart,Credit Card,2058
+2026-09-17,Expense,,Zomato,Debit Card,671
+2026-12-19,Expense,Shopping,Myntra,UPI,1462
+2026-07-08,Expense,Utilities,Airtel Fiber,Debit Card,356
