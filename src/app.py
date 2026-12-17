@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 
-st.set_page_config(page_title="Personal Spending Dashboard", layout="wide")
+st.set_page_config(page_title="Personal Spending Dashboard", layout="wide", initial_sidebar_state="expanded")
 st.title("Personal Spending Dashboard")
 st.caption("Interactive tracker for spending categories, monthly budgets, cash flow, and savings goals.")
 
